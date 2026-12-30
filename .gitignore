@@ -1,0 +1,8 @@
+__pycache__/
+*.class
+*.apk
+*.dex
+*.mpp
+*.keystore
+*.jks
+local/

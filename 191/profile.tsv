@@ -1,0 +1,30 @@
+property	value	source_url
+providerClass	Lo/ndExternalSyntheticLambda7;	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1219
+providerStartupTrapClass	Lo/mc$5;	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1220
+providerStartupDelegateField	e	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1221
+providerStartupDelegateType	Lo/mc$read;	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1222
+providerStartupDelegateMethod	a	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1223
+settingsViewModelClass	Lo/onAppOpenAdLoadFailed;	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1224
+applicationClass	Lo/lo;	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1225
+homeFragmentClass	Lo/r8lambdaTb_p0z6z2AqSZIga1YhmAVmiTPk;	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1226
+cookieClearMethod	b	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1227
+signatureClass		https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1228
+signatureMethod		https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1229
+signatureDelegateField		https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1230
+signatureDelegateType		https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1231
+signatureDelegateMethod		https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1232
+signatureSuperType		https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1233
+patchSignatureWrapper	false	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1234
+signatureDirectWrapperBypass	true	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1237
+viewModelFactoryClass	null	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1238
+viewModelDispatchField		https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1239
+viewModelTrapKind	ViewModelTrapKind.NONE	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1240
+settingsWindowFeatureDivideTrap	false	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1241
+hasHiltSettings	false	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1242
+hasLevelPlayBanner	false	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1243
+homeAdClass	Lo/qheCC;	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1244
+homeAdLoadMethod	null	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1245
+legacyPlusDisplayStateClass	Lo/lrb$RemoteActionCompatParcelizer;	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1246
+legacyPlusDisplayStateMethod	d	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1247
+bypassLegacySingleIdEntitlement	true	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1248
+legacyPlusFilterClass	Lo/m9ExternalSyntheticLambda1;	https://github.com/areteruhiro/Haiagaru-Morphe/blob/dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c/patches/src/main/kotlin/app/morphe/patches/chmate/HaiagaruPatch.kt#L1249

@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/areteruhiro/Haiagaru-Morphe",
+  "commit": "dcf468f70c33ed7b7d88ac51cbae3ec2993a3d0c",
+  "docs": 370,
+  "source_symbol_references": 3798,
+  "patch_functions": 316,
+  "bindings": {
+    "191": {
+      "operations": 34,
+      "owner_references": 720
+    },
+    "242": {
+      "operations": 37,
+      "owner_references": 805
+    }
+  },
+  "verification_tools": 1221
+}

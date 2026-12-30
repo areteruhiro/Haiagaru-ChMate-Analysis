@@ -1,0 +1,9 @@
+version	historical_result_file	checks	passed	failed	ui_checks	ui_passed
+191	hidden-identity-before-191.json	18	10	8		
+242	hidden-identity-before-242.json	18	10	8		
+191	hidden-identity-final-191.json	18	18	0		
+242	hidden-identity-final-242.json	18	18	0		
+191	viewer-settings-191.json	51	51	0	8	8
+242	viewer-settings-242.json	51	51	0	8	8
+191	x-media-fallback-191.json	12	12	0		
+242	x-media-fallback-242.json	12	12	0		

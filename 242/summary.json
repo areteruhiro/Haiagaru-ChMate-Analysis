@@ -1,0 +1,8 @@
+{
+  "apk_sha256": "fcbf88b903a040b7cdcc328149607bb4f3c5ef94fb3080e176453335a39e86ec",
+  "apk_bytes": 43228146,
+  "classes": 53476,
+  "methods": 286201,
+  "fields": 150806,
+  "reference_edges": 1240263
+}
